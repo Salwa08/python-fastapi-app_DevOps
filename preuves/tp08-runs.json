@@ -1,0 +1,453 @@
+{
+  "runs": [
+    {
+      "scenario": "base",
+      "run_id": 45852692617,
+      "commit": "dbbfdb866df14a0a4e0e0f3419353711f0e8b120",
+      "url": "https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45852692617",
+      "conclusion": "success",
+      "result_counts": {
+        "success": 6
+      },
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:21Z",
+          "completed_at": "2026-11-26T15:48:38Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:23Z",
+          "completed_at": "2026-11-26T15:49:07Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:21Z",
+          "completed_at": "2026-11-26T15:48:36Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.11)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:21Z",
+          "completed_at": "2026-11-26T15:49:05Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:21Z",
+          "completed_at": "2026-11-26T15:48:42Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:48:21Z",
+          "completed_at": "2026-11-26T15:48:57Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "fail-fast-true",
+      "run_id": 45853644449,
+      "commit": "5b7ea59176b9f75ef0f207ac09cc9f20c7362d02",
+      "url": "https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45853644449",
+      "conclusion": "failure",
+      "result_counts": {
+        "success": 4,
+        "failure": 1,
+        "cancelled": 1
+      },
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:54:18Z",
+          "completed_at": "2026-11-26T15:54:34Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:54:18Z",
+          "completed_at": "2026-11-26T15:54:33Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:54:18Z",
+          "completed_at": "2026-11-26T15:54:32Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:54:19Z",
+          "completed_at": "2026-11-26T15:54:36Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T15:54:18Z",
+          "completed_at": "2026-11-26T15:55:07Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "failure"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "conclusion": "cancelled",
+          "started_at": "2026-11-26T15:54:19Z",
+          "completed_at": "2026-11-26T15:55:07Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "failure"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "fail-fast-false",
+      "run_id": 45854385465,
+      "commit": "2aed724b4ec4654a4338cb6fbd3989c52908574c",
+      "url": "https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45854385465",
+      "conclusion": "failure",
+      "result_counts": {
+        "success": 4,
+        "failure": 2
+      },
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:59:01Z",
+          "completed_at": "2026-11-26T15:59:20Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:59:01Z",
+          "completed_at": "2026-11-26T15:59:21Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T15:59:01Z",
+          "completed_at": "2026-11-26T15:59:36Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "failure"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T15:59:01Z",
+          "completed_at": "2026-11-26T15:59:30Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "failure"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:59:01Z",
+          "completed_at": "2026-11-26T15:59:15Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T15:59:02Z",
+          "completed_at": "2026-11-26T15:59:19Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "final",
+      "run_id": 45854994747,
+      "commit": "6dc4fb4b5550bff6297da0f469e2615651260d1c",
+      "url": "https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45854994747",
+      "conclusion": "success",
+      "result_counts": {
+        "success": 6
+      },
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:02:44Z",
+          "completed_at": "2026-11-26T16:02:58Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:03:00Z",
+          "completed_at": "2026-11-26T16:03:16Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:03:45Z",
+          "completed_at": "2026-11-26T16:04:03Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:03:04Z",
+          "completed_at": "2026-11-26T16:03:43Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:02:44Z",
+          "completed_at": "2026-11-26T16:03:02Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "conclusion": "success",
+          "started_at": "2026-11-26T16:03:18Z",
+          "completed_at": "2026-11-26T16:03:58Z",
+          "checks": {
+            "Run linter": "success",
+            "Run tests": "success"
+          }
+        }
+      ]
+    }
+  ],
+  "max_parallel_observations": [
+    {
+      "observed_at": "2026-11-26T16:03:01.541697+00:00",
+      "run_status": "queued",
+      "active": 2,
+      "queued": 3,
+      "completed": 1,
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "status": "in_progress",
+          "conclusion": ""
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "status": "queued",
+          "conclusion": ""
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "status": "queued",
+          "conclusion": ""
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "status": "in_progress",
+          "conclusion": ""
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "status": "queued",
+          "conclusion": ""
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-26T16:03:51.668775+00:00",
+      "run_status": "queued",
+      "active": 2,
+      "queued": 0,
+      "completed": 4,
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "status": "in_progress",
+          "conclusion": ""
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "status": "in_progress",
+          "conclusion": ""
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-26T16:04:03.545556+00:00",
+      "run_status": "in_progress",
+      "active": 0,
+      "queued": 0,
+      "completed": 6,
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-11-26T16:04:22.868025+00:00",
+      "run_status": "completed",
+      "active": 0,
+      "queued": 0,
+      "completed": 6,
+      "jobs": [
+        {
+          "name": "Test API (ubuntu-latest, Python 3.11)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.13)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.14)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (ubuntu-latest, Python 3.12)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Test API (windows-latest, Python 3.13)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

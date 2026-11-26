@@ -57,9 +57,19 @@ toutes les combinaisons de systèmes et de versions, notamment dans ce TP.
 Un échec du seul job `experimental: true` reste toléré dans les deux cas
 grâce à son `continue-on-error`.
 
-Les résultats observés et les liens vers les deux runs seront conservés dans
-`PREUVES.md`. Le test temporaire `tests/test_break.py` est supprimé de la
-version finale.
+Résultats observés sur les commits d'expérience :
+
+| Réglage | Réussis | Échoués | Annulés | Run |
+| --- | --- | --- | --- | --- |
+| `fail-fast: true` | 4 | 1 | 1 | [45853644449](https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45853644449) |
+| `fail-fast: false` | 4 | 2 | 0 | [45854385465](https://github.com/Salwa08/python-fastapi-app_DevOps/actions/runs/45854385465) |
+
+Dans le premier run, Windows/Python 3.13 échoue et Windows/Python 3.12 est
+annulé ; les quatre jobs Ubuntu sont déjà réussis. Dans le second, les deux
+jobs Windows vont jusqu'à l'échec prévu et les quatre jobs Ubuntu réussissent.
+Les deux workflows échouent volontairement à cause de cette assertion Windows.
+Les commits exacts et les résultats sont détaillés dans `PREUVES.md`.
+Le test temporaire `tests/test_break.py` est supprimé de la version finale.
 
 ## Q5 - Deux raisons d'utiliser max-parallel
 
